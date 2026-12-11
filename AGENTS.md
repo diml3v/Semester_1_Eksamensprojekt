@@ -26,7 +26,6 @@ https://www.figma.com/design/dkHKw6ZBfmon2BOEQFRCec?node-id=129-181
 - CSS Grid og Flexbox til responsivt layout.
 - Git og GitHub til versionsstyring.
 - Figma som designreference.
-- Simply.com til statisk webhosting.
 - Projektet skal kunne åbnes direkte via index.html eller en lokal udviklingsserver uden build tools.
 
 
@@ -82,7 +81,6 @@ dimaAEP-portfolio/
 - Bevar eksisterende tekster, billeder, logo, spacing og visuelle hierarki.
 - Anvend dansk som hjemmesidens primære sprog.
 - Bevar eksisterende engelske fagbegreber.
-- Anvend den professionelle titel Video Editor, ikke Motion Designer.
 
 ## Farvepalette
 
@@ -198,6 +196,5 @@ Efter hver afsluttet opgave skal du beskrive:
 - Relevante fejl, risici eller begrænsninger.
 - Eventuelle manglende oplysninger eller assets.
 - Hvad brugeren eventuelt selv skal gøre.
-- Forslag til commit-besked, hvor relevant.
 
 Skeln tydeligt mellem implementeret, testet og ikke testet funktionalitet.
