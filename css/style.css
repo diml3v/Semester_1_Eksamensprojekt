@@ -304,6 +304,7 @@ details[open] .accordion-indicator::before {
 
 .project-details details p {
   padding: 0 16px 16px 0;
+  color: var(--muted);
   font-size: 0.9375rem;
   line-height: 1.4;
 }
@@ -357,25 +358,9 @@ details[open] .accordion-indicator::before {
   line-height: 1.2;
 }
 
-.portrait {
-  position: relative;
-  aspect-ratio: 566 / 598;
-  overflow: hidden;
-}
-
 .portrait img {
-  position: absolute;
-  width: 109.72%;
-  height: 103.85%;
-  max-width: none;
-  inset: 0 auto auto -4.86%;
-}
-
-.portrait::after {
-  position: absolute;
-  inset: 0;
-  content: "";
-  box-shadow: inset -181px -268px 239.3px -119px var(--background);
+  width: 100%;
+  height: auto;
 }
 
 .process {
@@ -614,7 +599,6 @@ details[open] .accordion-indicator::before {
 
   .project-details details p {
     padding-inline-end: 8px;
-    color: var(--muted);
   }
 
   .about {
